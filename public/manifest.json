@@ -1,0 +1,16 @@
+{
+  "name": "Namma BTP - Bengaluru Traffic Vigilance",
+  "short_name": "Namma BTP",
+  "description": "Your comprehensive traffic vigilance platform for Bangalore",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#06b6d4",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    }
+  ]
+}

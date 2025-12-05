@@ -31,14 +31,8 @@ const Header = ({ language, onLanguageChange }: HeaderProps) => {
       <div className="container flex h-16 items-center justify-between">
         {/* Logo & Title */}
         <div className="flex items-center gap-3">
-          <div className="relative">
-            <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 border border-primary/30">
-              <Shield className="h-5 w-5 text-primary" />
-            </div>
-            <span className="absolute -top-1 -right-1 flex h-3 w-3">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-success opacity-75"></span>
-              <span className="relative inline-flex rounded-full h-3 w-3 bg-success"></span>
-            </span>
+          <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary/10 border border-primary/30">
+            <Shield className="h-5 w-5 text-primary" />
           </div>
           <div className="flex flex-col">
             <h1 className="text-lg font-bold text-gradient-primary leading-tight">

@@ -64,7 +64,7 @@ const InteractiveMap = ({ language }: InteractiveMapProps) => {
   return (
     <div className="space-y-4">
       <Card variant="cyber" className="relative overflow-hidden">
-        <div className="relative h-[350px] sm:h-[400px] cyber-grid">
+        <div className="relative h-[60vh] min-h-[500px] cyber-grid">
           {/* Map Background with Grid */}
           <div className="absolute inset-0 bg-gradient-to-br from-secondary/50 to-background">
             <svg className="absolute inset-0 w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">

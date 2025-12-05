@@ -27,6 +27,7 @@ const HomeQuickActions = ({ language, onSOSClick }: HomeQuickActionsProps) => {
 
   const content = {
     en: {
+      title: "Quick Actions",
       fineChecker: "Fine Checker",
       fineDesc: "Check Pending Challans",
       towingSearch: "Towing Search",
@@ -41,6 +42,7 @@ const HomeQuickActions = ({ language, onSOSClick }: HomeQuickActionsProps) => {
       noResult: "Please enter a valid vehicle number",
     },
     kn: {
+      title: "ತ್ವರಿತ ಕ್ರಮಗಳು",
       fineChecker: "ದಂಡ ಪರಿಶೀಲನೆ",
       fineDesc: "ಬಾಕಿ ಚಲಾನ್‌ಗಳು",
       towingSearch: "ಟೋಯಿಂಗ್ ಹುಡುಕಾಟ",
@@ -120,32 +122,31 @@ const HomeQuickActions = ({ language, onSOSClick }: HomeQuickActionsProps) => {
 
   return (
     <>
-      <div className="absolute bottom-20 left-3 right-3 z-[1000]">
-        <div className="grid grid-cols-3 gap-2">
-          {actions.map((action) => (
-            <Card
-              key={action.id}
-              variant="cyber"
-              className="cursor-pointer hover:scale-[1.02] transition-transform bg-background/95 backdrop-blur"
-              onClick={action.onClick}
-            >
-              <div className="p-3 flex flex-col items-center gap-2">
-                <div
-                  className={cn(
-                    "w-10 h-10 rounded-lg flex items-center justify-center border",
-                    getColorClasses(action.color)
-                  )}
-                >
-                  <action.icon className="w-5 h-5" />
-                </div>
-                <div className="text-center">
-                  <p className="text-xs font-semibold">{action.title}</p>
-                  <p className="text-[10px] text-muted-foreground">{action.desc}</p>
-                </div>
+      <h2 className="text-lg font-semibold">{t.title}</h2>
+      <div className="grid grid-cols-3 gap-3">
+        {actions.map((action) => (
+          <Card
+            key={action.id}
+            variant="cyber"
+            className="cursor-pointer hover:scale-[1.02] transition-transform"
+            onClick={action.onClick}
+          >
+            <div className="p-4 flex flex-col items-center gap-3">
+              <div
+                className={cn(
+                  "w-12 h-12 rounded-xl flex items-center justify-center border",
+                  getColorClasses(action.color)
+                )}
+              >
+                <action.icon className="w-6 h-6" />
               </div>
-            </Card>
-          ))}
-        </div>
+              <div className="text-center">
+                <p className="text-sm font-semibold">{action.title}</p>
+                <p className="text-xs text-muted-foreground">{action.desc}</p>
+              </div>
+            </div>
+          </Card>
+        ))}
       </div>
 
       {/* Fine Checker Modal */}

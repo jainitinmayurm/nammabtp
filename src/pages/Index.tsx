@@ -1,7 +1,7 @@
 import { useState } from "react";
 import Header from "@/components/Header";
 import BottomNav from "@/components/BottomNav";
-import InteractiveMap from "@/components/InteractiveMap";
+import CityMap from "@/components/CityMap";
 import HomeQuickActions from "@/components/HomeQuickActions";
 import DailyTips from "@/components/DailyTips";
 import PublicEyeReport from "@/components/PublicEyeReport";
@@ -38,7 +38,7 @@ const Index = () => {
       {/* Home View */}
       {activeTab === "home" && (
         <main className="container py-4 pb-32 space-y-4">
-          <InteractiveMap language={language} />
+          <CityMap />
           <DailyTips language={language} />
           <HomeQuickActions language={language} onSOSClick={handleSOSClick} />
         </main>

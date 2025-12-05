@@ -76,16 +76,22 @@ const markers = [
 
 const CityMap = () => {
   return (
-    <div className="w-full h-[60vh] min-h-[400px] rounded-xl overflow-hidden border border-border/50 shadow-lg">
+    <div className="w-full h-[60vh] min-h-[400px] rounded-2xl overflow-hidden border border-primary/30 shadow-2xl relative group">
+      {/* Cyber glow effect */}
+      <div className="absolute inset-0 bg-gradient-to-b from-primary/10 via-transparent to-info/10 pointer-events-none z-10 rounded-2xl" />
+      <div className="absolute -inset-0.5 bg-gradient-to-r from-primary/20 via-info/20 to-primary/20 rounded-2xl blur-sm opacity-60 group-hover:opacity-100 transition-opacity duration-500 -z-10" />
+      
       <MapContainer
         center={[12.9716, 77.5946]}
         zoom={12}
         scrollWheelZoom={true}
         style={{ height: '100%', width: '100%' }}
+        className="rounded-2xl"
       >
+        {/* Dark themed map tiles */}
         <TileLayer
-          attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
-          url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
+          attribution='&copy; <a href="https://carto.com/">CARTO</a>'
+          url="https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png"
         />
         {markers.map((marker, index) => (
           <Marker
@@ -99,6 +105,12 @@ const CityMap = () => {
           </Marker>
         ))}
       </MapContainer>
+      
+      {/* Corner accents */}
+      <div className="absolute top-0 left-0 w-8 h-8 border-l-2 border-t-2 border-primary/50 rounded-tl-2xl pointer-events-none z-20" />
+      <div className="absolute top-0 right-0 w-8 h-8 border-r-2 border-t-2 border-primary/50 rounded-tr-2xl pointer-events-none z-20" />
+      <div className="absolute bottom-0 left-0 w-8 h-8 border-l-2 border-b-2 border-info/50 rounded-bl-2xl pointer-events-none z-20" />
+      <div className="absolute bottom-0 right-0 w-8 h-8 border-r-2 border-b-2 border-info/50 rounded-br-2xl pointer-events-none z-20" />
     </div>
   );
 };

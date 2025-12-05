@@ -202,33 +202,3 @@
     100% { background-position: 200% 0; }
   }
 }
-
-/* Leaflet Custom Styles */
-.leaflet-popup-content-wrapper {
-  background: hsl(222 47% 13%);
-  color: hsl(210 40% 98%);
-  border-radius: 0.75rem;
-  border: 1px solid hsl(222 47% 20%);
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
-}
-
-.leaflet-popup-tip {
-  background: hsl(222 47% 13%);
-  border: 1px solid hsl(222 47% 20%);
-}
-
-.leaflet-popup-close-button {
-  color: hsl(215 20% 65%) !important;
-}
-
-.leaflet-popup-close-button:hover {
-  color: hsl(210 40% 98%) !important;
-}
-
-.leaflet-container {
-  font-family: 'Inter', sans-serif;
-}
-
-.custom-marker {
-  z-index: 1000 !important;
-}

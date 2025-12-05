@@ -36,7 +36,7 @@ const Index = () => {
 
       {/* Home View */}
       {activeTab === "home" && (
-        <main className="relative pb-24">
+        <main className="container py-4 pb-32 space-y-4">
           <InteractiveMap language={language} />
           <HomeQuickActions language={language} onSOSClick={handleSOSClick} />
         </main>
@@ -44,23 +44,17 @@ const Index = () => {
 
       {/* Report View */}
       {activeTab === "report" && (
-        <main className="pb-24">
-          <PublicEyeReport language={language} onSubmit={handleReportSubmit} />
-        </main>
+        <PublicEyeReport language={language} onSubmit={handleReportSubmit} />
       )}
 
       {/* Learn View */}
       {activeTab === "learn" && (
-        <main className="pb-24">
-          <AwarenessHub language={language} onKarmaEarned={handleKarmaEarned} />
-        </main>
+        <AwarenessHub language={language} onKarmaEarned={handleKarmaEarned} />
       )}
 
       {/* Community View */}
       {activeTab === "community" && (
-        <main className="pb-24">
-          <CommunityView language={language} userKarma={userKarma} />
-        </main>
+        <CommunityView language={language} userKarma={userKarma} />
       )}
 
       <BottomNav

@@ -102,7 +102,7 @@ const quizQuestions = [
 ];
 
 const AwarenessHub = ({ language, onKarmaEarned }: AwarenessHubProps) => {
-  const [activeSubTab, setActiveSubTab] = useState<SubTab>("tips");
+  const [activeSubTab, setActiveSubTab] = useState<SubTab>("quiz");
   const [searchQuery, setSearchQuery] = useState("");
   
   // Quiz state
@@ -217,9 +217,9 @@ const AwarenessHub = ({ language, onKarmaEarned }: AwarenessHubProps) => {
   );
 
   const subTabs = [
-    { id: "tips" as SubTab, label: t.dailyTips, icon: Lightbulb },
-    { id: "knowledge" as SubTab, label: t.knowledgeBank, icon: Book },
     { id: "quiz" as SubTab, label: t.quiz, icon: HelpCircle },
+    { id: "knowledge" as SubTab, label: t.knowledgeBank, icon: Book },
+    { id: "tips" as SubTab, label: t.dailyTips, icon: Lightbulb },
   ];
 
   const getQuestionText = () => language === "en" ? currentQuestion.question : currentQuestion.questionKn;

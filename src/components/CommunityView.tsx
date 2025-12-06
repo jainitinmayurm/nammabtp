@@ -41,11 +41,11 @@ const CommunityView = ({ language, userKarma }: CommunityViewProps) => {
       successMsg: "Thank you! BTP Indiranagar Station will contact you shortly.",
       junctions: ["Silk Board", "Sony World Signal", "Trinity Circle", "Marathahalli", "KR Puram"],
       leaders: [
-        { name: "Rahul D.", points: 1200 },
-        { name: "Priya S.", points: 1150 },
-        { name: "Karthik M.", points: 980 },
-        { name: "Sneha R.", points: 920 },
-        { name: "Arun K.", points: 890 },
+        { name: "Rahul D.", points: 450 },
+        { name: "Priya S.", points: 320 },
+        { name: "Arun K.", points: 210 },
+        { name: "Sneha R.", points: 180 },
+        { name: "Karthik M.", points: 95 },
       ],
     },
     kn: {
@@ -63,11 +63,11 @@ const CommunityView = ({ language, userKarma }: CommunityViewProps) => {
       successMsg: "ಧನ್ಯವಾದಗಳು! BTP ಇಂದಿರಾನಗರ ಸ್ಟೇಷನ್ ಶೀಘ್ರದಲ್ಲೇ ನಿಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸುತ್ತದೆ.",
       junctions: ["ಸಿಲ್ಕ್ ಬೋರ್ಡ್", "ಸೋನಿ ವರ್ಲ್ಡ್ ಸಿಗ್ನಲ್", "ಟ್ರಿನಿಟಿ ಸರ್ಕಲ್", "ಮಾರತಹಳ್ಳಿ", "KR ಪುರಂ"],
       leaders: [
-        { name: "ರಾಹುಲ್ D.", points: 1200 },
-        { name: "ಪ್ರಿಯಾ S.", points: 1150 },
-        { name: "ಕಾರ್ತಿಕ್ M.", points: 980 },
-        { name: "ಸ್ನೇಹ R.", points: 920 },
-        { name: "ಅರುಣ್ K.", points: 890 },
+        { name: "ರಾಹುಲ್ D.", points: 450 },
+        { name: "ಪ್ರಿಯಾ S.", points: 320 },
+        { name: "ಅರುಣ್ K.", points: 210 },
+        { name: "ಸ್ನೇಹ R.", points: 180 },
+        { name: "ಕಾರ್ತಿಕ್ M.", points: 95 },
       ],
     },
   };

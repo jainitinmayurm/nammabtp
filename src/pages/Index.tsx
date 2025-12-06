@@ -59,6 +59,16 @@ const Index = () => {
         <CommunityView language={language} userKarma={userKarma} />
       )}
 
+      {/* Footer with Personnel Login */}
+      <footer className="fixed bottom-20 left-0 right-0 text-center pb-2 z-10">
+        <a
+          href="/astram-login"
+          className="text-xs text-muted-foreground/50 hover:text-muted-foreground transition-colors"
+        >
+          Personnel Login
+        </a>
+      </footer>
+
       <BottomNav
         activeTab={activeTab}
         onTabChange={setActiveTab}

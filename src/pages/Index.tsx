@@ -14,7 +14,7 @@ type TabType = "home" | "report" | "learn" | "community";
 const Index = () => {
   const [language, setLanguage] = useState<"en" | "kn">("en");
   const [activeTab, setActiveTab] = useState<TabType>("home");
-  const [userKarma, setUserKarma] = useState(850);
+  const [userKarma, setUserKarma] = useState(0);
 
   const handleSOSClick = () => {
     toast.error("🚨 EMERGENCY", {

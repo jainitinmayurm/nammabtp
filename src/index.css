@@ -201,4 +201,15 @@
     0% { background-position: -200% 0; }
     100% { background-position: 200% 0; }
   }
+
+  /* Cyber Map - Navy Blue Tint */
+  .cyber-map .leaflet-tile-pane {
+    filter: sepia(100%) hue-rotate(190deg) saturate(300%) brightness(70%);
+  }
+
+  /* Ensure markers stay visible above the filter */
+  .cyber-map .leaflet-marker-pane,
+  .cyber-map .leaflet-popup-pane {
+    filter: none;
+  }
 }

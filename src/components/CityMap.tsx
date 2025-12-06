@@ -76,7 +76,7 @@ const markers = [
 
 const CityMap = () => {
   return (
-    <div className="w-full h-[60vh] min-h-[400px] rounded-2xl overflow-hidden border border-primary/30 shadow-2xl relative group">
+    <div className="w-full h-[50vh] min-h-[350px] rounded-2xl overflow-hidden border border-primary/30 shadow-2xl relative group">
       {/* Cyber glow effect */}
       <div className="absolute inset-0 bg-gradient-to-b from-primary/10 via-transparent to-info/10 pointer-events-none z-10 rounded-2xl" />
       <div className="absolute -inset-0.5 bg-gradient-to-r from-primary/20 via-info/20 to-primary/20 rounded-2xl blur-sm opacity-60 group-hover:opacity-100 transition-opacity duration-500 -z-10" />
@@ -106,41 +106,30 @@ const CityMap = () => {
         ))}
       </MapContainer>
       
-      {/* Map Legend */}
-      <div className="absolute bottom-4 left-4 right-4 z-20 bg-background/90 backdrop-blur-sm rounded-xl border border-primary/30 p-4">
-        <div className="flex items-center gap-2 mb-3">
-          <svg className="w-5 h-5 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+      {/* Map Legend - positioned inside map */}
+      <div className="absolute bottom-3 left-3 right-3 z-[1000] bg-background/95 backdrop-blur-md rounded-xl border border-primary/40 p-3 shadow-lg">
+        <div className="flex items-center gap-2 mb-2">
+          <svg className="w-4 h-4 text-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
             <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
           </svg>
-          <span className="font-semibold text-sm">Map Layers</span>
+          <span className="font-semibold text-xs text-primary">Map Layers</span>
         </div>
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
-          <div className="flex items-center gap-2 px-3 py-2 rounded-lg border border-purple-500/50 bg-purple-500/10">
-            <svg className="w-4 h-4 text-purple-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-              <path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z" />
-            </svg>
+          <div className="flex items-center gap-2 px-2 py-1.5 rounded-lg border border-purple-500/50 bg-purple-500/10">
+            <div className="w-3 h-3 rounded-full bg-purple-500" />
             <span className="text-xs text-purple-400 font-medium">VIP Movement</span>
           </div>
-          <div className="flex items-center gap-2 px-3 py-2 rounded-lg border border-orange-500/50 bg-orange-500/10">
-            <svg className="w-4 h-4 text-orange-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-              <circle cx="12" cy="12" r="10" />
-              <path d="M12 6v6l4 2" />
-            </svg>
+          <div className="flex items-center gap-2 px-2 py-1.5 rounded-lg border border-orange-500/50 bg-orange-500/10">
+            <div className="w-3 h-3 rounded-full bg-orange-500" />
             <span className="text-xs text-orange-400 font-medium">Infrastructure</span>
           </div>
-          <div className="flex items-center gap-2 px-3 py-2 rounded-lg border border-destructive/50 bg-destructive/10">
-            <svg className="w-4 h-4 text-destructive" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-              <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
-              <line x1="12" y1="9" x2="12" y2="13" />
-              <line x1="12" y1="17" x2="12.01" y2="17" />
-            </svg>
-            <span className="text-xs text-destructive font-medium">Accidents</span>
+          <div className="flex items-center gap-2 px-2 py-1.5 rounded-lg border border-red-500/50 bg-red-500/10">
+            <div className="w-3 h-3 rounded-full bg-red-500" />
+            <span className="text-xs text-red-400 font-medium">Accidents</span>
           </div>
-          <div className="flex items-center gap-2 px-3 py-2 rounded-lg border border-info/50 bg-info/10">
-            <svg className="w-4 h-4 text-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-              <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
-            </svg>
-            <span className="text-xs text-info font-medium">Waterlogging</span>
+          <div className="flex items-center gap-2 px-2 py-1.5 rounded-lg border border-cyan-500/50 bg-cyan-500/10">
+            <div className="w-3 h-3 rounded-full bg-cyan-500" />
+            <span className="text-xs text-cyan-400 font-medium">Waterlogging</span>
           </div>
         </div>
       </div>

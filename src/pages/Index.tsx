@@ -38,7 +38,7 @@ const Index = () => {
       {/* Home View */}
       {activeTab === "home" && (
         <main className="container py-4 pb-32 space-y-4">
-          <CityMap />
+          <CityMap language={language} />
           <DailyTips language={language} />
           <HomeQuickActions language={language} onSOSClick={handleSOSClick} />
         </main>

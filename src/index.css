@@ -201,17 +201,4 @@
     0% { background-position: -200% 0; }
     100% { background-position: 200% 0; }
   }
-
-  /* Cyber Map - Blueprint Invert for sharp legibility */
-  .cyber-map .leaflet-tile-pane {
-    filter: invert(1) hue-rotate(180deg) brightness(95%) contrast(125%);
-  }
-
-  /* Ensure markers and popups stay visible above the filter */
-  .cyber-map .leaflet-marker-pane,
-  .cyber-map .leaflet-popup-pane,
-  .cyber-map .leaflet-shadow-pane {
-    filter: none;
-    z-index: 50;
-  }
 }

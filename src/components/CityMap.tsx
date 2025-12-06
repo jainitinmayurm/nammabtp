@@ -121,12 +121,12 @@ const CityMap = ({ language = 'en' }: CityMapProps) => {
         zoom={12}
         scrollWheelZoom={true}
         style={{ height: '100%', width: '100%' }}
-        className="rounded-2xl cyber-map"
+        className="rounded-2xl [&_.leaflet-tile-pane]:invert [&_.leaflet-tile-pane]:hue-rotate-180 [&_.leaflet-tile-pane]:brightness-95 [&_.leaflet-tile-pane]:contrast-90 [&_.leaflet-tile-pane]:saturate-150"
       >
-        {/* CartoDB Positron with Blueprint Invert filter for sharp text */}
+        {/* Standard OSM with CSS filter for cyber-blue effect */}
         <TileLayer
-          attribution='&copy; <a href="https://carto.com/">CARTO</a>'
-          url="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png"
+          attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+          url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
         />
         {markers.map((marker, index) => (
           <Marker

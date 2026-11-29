@@ -21,17 +21,10 @@ Bengaluru commuters need a clear way to understand local traffic disruptions, wh
 
 ## Screenshots
 
-Add screenshots at the paths below to display them in this table. The image files are not included in the repository yet.
-
-| Screenshot | Screenshot |
-| --- | --- |
-| <img width="3310" height="1847" alt="Prototype 11" src="https://github.com/user-attachments/assets/bde48ed9-d05a-4e28-aad2-c3a3b62b0da1" />
-<br>**Home Map** | <img width="2990" height="1865" alt="Prototype_04" src="https://github.com/user-attachments/assets/311f8485-4d96-410f-8dc9-ea5dd8c8cdce" />
-<br>**Public Eye Report** |
-| <img width="3255" height="1862" alt="Prototype 05" src="https://github.com/user-attachments/assets/ab99edd1-b9a6-4dd4-b083-053069ecb1d2" />
-<br>**Learn and Quiz Hub** | <img width="3798" height="3550" alt="Prototype 12" src="https://github.com/user-attachments/assets/f3b7b234-9d62-4ba1-acfb-22ce0b7feee6" />
-<br>**ASTraM Command Center** |
-
+| Public & Official Views | Features |
+| :---: | :---: |
+| <img width="100%" alt="ASTraM Login" src="https://github.com/user-attachments/assets/607d3b18-9279-4556-9cbc-3403e7f7a004" /><br>**HOME Map** | <img width="100%" alt="Public Eye Report" src="https://github.com/user-attachments/assets/311f8485-4d96-410f-8dc9-ea5dd8c8cdce" /><br>**Public Eye Report** |
+| <img width="100%" alt="Learn and Quiz Hub" src="https://github.com/user-attachments/assets/ab99edd1-b9a6-4dd4-b083-053069ecb1d2" /><br>**Learn and Quiz Hub** | <img width="100%" alt="ASTraM Command Center" src="https://github.com/user-attachments/assets/f3b7b234-9d62-4ba1-acfb-22ce0b7feee6" /><br>**ASTraM Command Center** |
 ## Features
 
 ### Public Mode — Citizens

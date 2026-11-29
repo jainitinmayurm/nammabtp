@@ -157,4 +157,4 @@ Contributions are welcome. For a change:
 
 ## License
 
-This README identifies the project as MIT-licensed, as requested. A separate root-level `LICENSE` file is not currently present in the repository; add the full MIT license text there before relying on the license designation for redistribution.
+This project is licensed under the [MIT License](./LICENSE).

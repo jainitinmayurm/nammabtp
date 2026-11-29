@@ -25,8 +25,12 @@ Add screenshots at the paths below to display them in this table. The image file
 
 | Screenshot | Screenshot |
 | --- | --- |
-| ![Home Map screenshot placeholder](./docs/screenshots/home-map.png)<br>**Home Map** | ![Public Eye Report screenshot placeholder](./docs/screenshots/public-eye-report.png)<br>**Public Eye Report** |
-| ![Learn and Quiz Hub screenshot placeholder](./docs/screenshots/learn-quiz-hub.png)<br>**Learn and Quiz Hub** | ![Police Command Center screenshot placeholder](./docs/screenshots/astram-command-center.png)<br>**ASTraM Command Center** |
+| <img width="3310" height="1847" alt="Prototype 11" src="https://github.com/user-attachments/assets/bde48ed9-d05a-4e28-aad2-c3a3b62b0da1" />
+<br>**Home Map** | <img width="2990" height="1865" alt="Prototype_04" src="https://github.com/user-attachments/assets/311f8485-4d96-410f-8dc9-ea5dd8c8cdce" />
+<br>**Public Eye Report** |
+| <img width="3255" height="1862" alt="Prototype 05" src="https://github.com/user-attachments/assets/ab99edd1-b9a6-4dd4-b083-053069ecb1d2" />
+<br>**Learn and Quiz Hub** | <img width="3798" height="3550" alt="Prototype 12" src="https://github.com/user-attachments/assets/f3b7b234-9d62-4ba1-acfb-22ce0b7feee6" />
+<br>**ASTraM Command Center** |
 
 ## Features
 

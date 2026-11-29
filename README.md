@@ -1,120 +1,92 @@
-# Namma BTP IDTL Project
+# Namma BTP
 
-Project Name: Namma BTP (Bengaluru Traffic Vigilance Platform)
+**Bengaluru Traffic Vigilance Platform** is a responsive prototype for exploring citizen-facing traffic information and a police command-center experience.
 
-Goal: Create a comprehensive, city-wide Progressive Web App (PWA) for Bangalore Traffic Police. It serves two distinct user bases: Citizens (Public Mode) and Police Personnel (Station & HQ Modes).
+- **Public app:** [nammabtp.lovable.app](https://nammabtp.lovable.app)
+- **Police demo:** open **Personnel Login** from the public app footer
 
-Tech Stack: React, Tailwind CSS, Shadcn UI, Supabase (Auth, Database, Realtime), Mapbox GL.
+## What’s in the prototype
 
-Design Aesthetic:
+### Public mode
 
-Theme: "Cyber-Physical" (Dark Mode by default).
+- Bengaluru map with sample VIP movement, waterlogging, roadwork, and incident markers.
+- English and Kannada interface options.
+- Quick-action demos for challan lookup, towed-vehicle lookup, and SOS.
+- Public Eye reporting flow with sample location and category selection.
+- Traffic-sign quiz, searchable sample fines, and driving tips.
+- Community leaderboard and volunteer registration form.
 
-Palette: Navy Blue (#0f172a) backgrounds, Neon Cyan (#06b6d4) for data, Warning Orange (#f97316) for construction, Purple for VIP Movement, and Signal Red (#ef4444) for emergencies.
+### ASTraM command center
 
-Bilingual: Top navigation bar must have a toggle for English / Kannada.
+- Demo badge-ID and simulated biometric verification screen.
+- War Room map with sample patrol, ambulance, and drone units.
+- Citizen-report review controls and sample operational indicators.
+- Green Wave and mass-alert controls with simulated confirmation messages.
 
---- PART 1: PUBLIC MODE (CITIZENS) ---
+## Important: prototype only
 
-1. Hero Feature: The Live Obstruction Map
+This project currently uses demonstration data and browser-only state. It is **not connected to a live police service or backend**. Map markers, reports, leaderboard values, fines, vehicle lookups, patrol positions, broadcasts, and SOS confirmations are examples—not live or authoritative information. Form submissions and progress are not saved between visits.
 
-Map Interface: Full-screen interactive map of Bangalore.
+The ASTraM badge ID (`BTP-ADMIN`) and biometric scan are a demonstration flow, not authentication or an access-control system. Do not use this prototype for emergency response, official traffic decisions, or real citizen-data collection.
 
-Dynamic Layers (Toggles):
+The public map loads OpenStreetMap tiles over the internet and applies a visual theme in the app. A network connection is required to load map tiles; offline map support is not configured.
 
-🟣 VIP Movement: Purple lines showing routes to avoid (Data sourced from Police).
+## Run locally
 
-🚧 Infrastructure: Orange cones for "White-topping" or Metro work (shows "Expected Completion Date").
+### Requirements
 
-🔴 Accidents/Congestion: Red zones based on real-time user reports.
+- Node.js and npm
+- Internet access for map tiles and remote demo imagery
 
-💧 Waterlogging: Blue icons for flooded underpasses.
-
-Auto-Jurisdiction: Displays current location context: "You are in Hulimavu Traffic Limits."
-
-2. "Public Eye" Reporting & Gamification
-
-Context-Aware Reporting: User snaps a photo -> Location auto-tagged -> Select Category.
-
-Categories:
-
-Violations: No Helmet, Signal Jump, Wrong Side.
-
-Auto-Rickshaw: Refusing Ride, Faulty Meter, Demanding Excess Fare.
-
-Civic: Broken Signal, Pothole.
-
-Gamification: "Karma Points" system. Users earn points for verified reports. Show a "Top Samaritans" leaderboard.
-
-3. Emergency & Utilities (The "Toolbox")
-
-SOS Button: A persistent Red button. On click: Shares live location with nearest Station + 108 Ambulance + Emergency Contacts.
-
-Towing Locator: Input Vehicle Number -> Show which Police Yard the car was towed to (with Map link).
-
-Fine Checker: Check pending challans via vehicle number.
-
-4. Awareness & Education Hub
-
-Daily Tips: Card carousel showing "Smart Driving Tips" (e.g., "Heavy rain expected in Hebbal: Use fog lights").
-
-Knowledge Bank: Searchable list of Traffic Signs & Fines.
-
-Quiz Mode: A mini-game "Know Your Signs" to educate users.
-
---- PART 2: OFFICIAL MODE (POLICE) ---
-
-1. Station Admin (e.g., Hulimavu Station)
-
-Map Control: Ability to "Draw" a VIP route or "Drop" a Construction pin on the map, which instantly updates the Public View.
-
-Incident Feed: Kanban board (Incoming -> Verified -> Resolved) to manage citizen reports.
-
-Patrol Management: Live GPS tracking of "Cheetah" (Bikes) and "Hoysala" (Jeeps) within their jurisdiction.
-
-2. HQ Command (Super Admin)
-
-City-Wide War Room: Heatmap of the entire city showing report density.
-
-Station Analytics: Compare performance (e.g., "Hulimavu resolved 50 tickets today").
-
-Broadcasting: Push "City-Wide Alerts" (e.g., "Orange Alert: Avoid Outer Ring Road").
-
---- DATABASE SCHEMA (SUPABASE) ---
-
-users: (id, phone, karma_points, language_pref)
-
-stations: (id, name, lat, long, jurisdiction_polygon, phone_contact)
-
-obstructions: (id, type [VIP/CONSTRUCTION/ACCIDENT], lat, long, description, status, end_time)
-
-reports: (id, user_id, station_id, category, image_url, status, lat, long)
-
-towed_vehicles: (id, reg_number, station_id, yard_location)
-
-education_content: (id, title, content_text, type [TIP/RULE])
-
-Instruction: Start by generating the Public Mode Dashboard. It should feature the Live Map prominently at the top, followed by a "Quick Actions" grid (Report, Towing, SOS) and the "Traffic Awareness" cards at the bottom. Ensure the design is responsive for mobile.
-
-This project was built with [Lovable](https://lovable.dev).
-
-**Live app**: https://nammabtp.lovable.app
-
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/38801a08-75bd-4a8f-a66e-fe56d71f13d2).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+### Install and start
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+git clone <repository-url>
+cd <repository-directory>
+npm install
 npm run dev
 ```
+
+Vite prints the local development URL after startup.
+
+### Available commands
+
+```sh
+npm run dev       # Start the development server
+npm run build     # Create a production build
+npm run build:dev # Create a development-mode build
+npm run preview   # Preview a production build locally
+npm run lint      # Run ESLint
+```
+
+## Technology
+
+- React 18, TypeScript, and Vite
+- Tailwind CSS with shadcn/ui and Radix UI
+- React Router for the public and ASTraM demo screens
+- React Leaflet and Leaflet for maps
+- Framer Motion for interface animations
+- Sonner and the project toast components for feedback
+
+## Main screens and source locations
+
+| Screen or area | Location |
+| --- | --- |
+| Public dashboard and tab navigation | `src/pages/Index.tsx`, `src/components/BottomNav.tsx` |
+| Bengaluru map | `src/components/CityMap.tsx` |
+| Citizen reporting | `src/components/PublicEyeReport.tsx` |
+| Awareness hub and quiz | `src/components/AwarenessHub.tsx` |
+| Community and volunteer form | `src/components/CommunityView.tsx` |
+| ASTraM demo login | `src/pages/AstramLogin.tsx` |
+| ASTraM command center | `src/pages/AstramDashboard.tsx`, `src/components/astram/` |
+| App routes and shared providers | `src/App.tsx` |
+
+The public screen is served at `/`. The ASTraM demo flow uses `/astram-login` and `/astram-dashboard`.
+
+## PWA note
+
+The repository includes `public/manifest.json` with app name and display settings. Offline caching and a service worker are not configured in this prototype.
+
+## Continue in Lovable
+
+[Open this project in the Lovable editor](https://lovable.dev/projects/38801a08-75bd-4a8f-a66e-fe56d71f13d2).
